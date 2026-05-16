@@ -1,5 +1,5 @@
 # 天地银行
-[示例](https://wwcrdrvf6u.github.io/tdbank/)
+[示例](https://tiandibank.netlify.app/)
 ### 天地银行服务通道
 - 个人客户登录
 - 家族账户登录
