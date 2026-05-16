@@ -313,17 +313,186 @@
     </header>
 
     <section class="py-20">
-        <div class="container mx-auto px-4 max-w-4xl">
-            <div class="bg-gray-800 p-8 rounded-xl shadow-lg">
-                <h2 class="text-3xl font-bold mb-6 text-yellow-400">冥府最新公告</h2>
-                <div class="prose prose-invert text-gray-300">
-                    <p>阎王殿发布：关于近期冥币发行调整的通知</p>
-                    <ul>
-                        <li>新版冥币将于本月发行</li>
-                        <li>新增加密技术防伪标识</li>
-                        <li>兑换流程优化升级</li>
-                    </ul>
+        <div class="container mx-auto px-4 max-w-6xl">
+            <!-- 页面标题 -->
+            <div class="text-center mb-12">
+                <h1 class="text-4xl font-bold text-yellow-400 mb-4">
+                    <i class="fas fa-bullhorn mr-3"></i>天地银行公告中心
+                </h1>
+                <p class="text-gray-400">发布最新银行公告、新闻动态与重要通知</p>
+            </div>
+
+            <!-- 公告分类标签 -->
+            <div class="flex flex-wrap justify-center gap-4 mb-12">
+                <button class="px-6 py-2 bg-yellow-500 text-black rounded-full font-semibold hover:bg-yellow-600 transition">全部公告</button>
+                <button class="px-6 py-2 bg-gray-700 text-gray-300 rounded-full font-semibold hover:bg-gray-600 transition">重要通知</button>
+                <button class="px-6 py-2 bg-gray-700 text-gray-300 rounded-full font-semibold hover:bg-gray-600 transition">业务公告</button>
+                <button class="px-6 py-2 bg-gray-700 text-gray-300 rounded-full font-semibold hover:bg-gray-600 transition">系统维护</button>
+                <button class="px-6 py-2 bg-gray-700 text-gray-300 rounded-full font-semibold hover:bg-gray-600 transition">优惠活动</button>
+            </div>
+
+            <!-- 公告列表 -->
+            <div class="grid grid-cols-1 gap-6">
+                <!-- 公告项 1 -->
+                <div class="bg-gray-800 p-6 rounded-xl shadow-lg hover:shadow-yellow-500/20 transition-all border-l-4 border-yellow-500">
+                    <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-3">
+                        <div class="flex items-center gap-3 mb-2 md:mb-0">
+                            <span class="px-3 py-1 bg-red-600 text-white text-xs rounded-full font-semibold">重要</span>
+                            <h3 class="text-xl font-bold text-yellow-400">关于发行2024年版新版冥币的公告</h3>
+                        </div>
+                        <span class="text-gray-500 text-sm">2024-01-15</span>
+                    </div>
+                    <p class="text-gray-300 mb-4">
+                        为提升冥币防伪性能，改善用户体验，天地银行将于2024年2月1日起正式发行2024年版新版冥币。
+                        新版冥币采用先进的阴阳加密技术，增加全息防伪标识，大幅提升安全性...
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm text-gray-500">
+                            <i class="fas fa-eye mr-1"></i> 阅读：15,234 &nbsp;
+                            <i class="fas fa-folder mr-1"></i> 分类：业务公告
+                        </span>
+                        <a href="./news-detail1.html" class="text-yellow-500 hover:text-yellow-400 font-semibold">
+                            查看详情 <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
                 </div>
+
+                <!-- 公告项 2 -->
+                <div class="bg-gray-800 p-6 rounded-xl shadow-lg hover:shadow-yellow-500/20 transition-all border-l-4 border-blue-500">
+                    <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-3">
+                        <div class="flex items-center gap-3 mb-2 md:mb-0">
+                            <span class="px-3 py-1 bg-blue-600 text-white text-xs rounded-full font-semibold">通知</span>
+                            <h3 class="text-xl font-bold text-yellow-400">关于调整阴阳转账手续费的通知</h3>
+                        </div>
+                        <span class="text-gray-500 text-sm">2024-01-10</span>
+                    </div>
+                    <p class="text-gray-300 mb-4">
+                        根据天庭金融管理局最新指导意见，自2024年2月1日起，天地银行将对阴阳转账手续费进行调整。
+                        调整后，普通转账手续费将由原来的5%降至3%，大额转账享受更多优惠...
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm text-gray-500">
+                            <i class="fas fa-eye mr-1"></i> 阅读：12,456 &nbsp;
+                            <i class="fas fa-folder mr-1"></i> 分类：重要通知
+                        </span>
+                        <a href="./news-detail2.html" class="text-yellow-500 hover:text-yellow-400 font-semibold">
+                            查看详情 <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 公告项 3 -->
+                <div class="bg-gray-800 p-6 rounded-xl shadow-lg hover:shadow-yellow-500/20 transition-all border-l-4 border-green-500">
+                    <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-3">
+                        <div class="flex items-center gap-3 mb-2 md:mb-0">
+                            <span class="px-3 py-1 bg-green-600 text-white text-xs rounded-full font-semibold">喜讯</span>
+                            <h3 class="text-xl font-bold text-yellow-400">天地银行荣获"年度最佳跨界金融机构"称号</h3>
+                        </div>
+                        <span class="text-gray-500 text-sm">2024-01-05</span>
+                    </div>
+                    <p class="text-gray-300 mb-4">
+                        在近日举行的第三届三界金融峰会上，天地银行凭借卓越的服务质量和创新能力，
+                        荣获由天庭金融管理局、地府财政司联合颁发的"年度最佳跨界金融机构"荣誉称号...
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm text-gray-500">
+                            <i class="fas fa-eye mr-1"></i> 阅读：9,876 &nbsp;
+                            <i class="fas fa-folder mr-1"></i> 分类：新闻动态
+                        </span>
+                        <a href="./news-detail3.html" class="text-yellow-500 hover:text-yellow-400 font-semibold">
+                            查看详情 <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 公告项 4 -->
+                <div class="bg-gray-800 p-6 rounded-xl shadow-lg hover:shadow-yellow-500/20 transition-all border-l-4 border-purple-500">
+                    <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-3">
+                        <div class="flex items-center gap-3 mb-2 md:mb-0">
+                            <span class="px-3 py-1 bg-purple-600 text-white text-xs rounded-full font-semibold">活动</span>
+                            <h3 class="text-xl font-bold text-yellow-400">中元节特别服务：延长营业时间至子时</h3>
+                        </div>
+                        <span class="text-gray-500 text-sm">2023-12-28</span>
+                    </div>
+                    <p class="text-gray-300 mb-4">
+                        为更好地服务广大客户，天地银行将在中元节期间（农历七月十四至七月十六）延长营业时间。
+                        各分行将营业至子时（23:00-01:00），并提供专属祭祀用品兑换服务...
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm text-gray-500">
+                            <i class="fas fa-eye mr-1"></i> 阅读：18,765 &nbsp;
+                            <i class="fas fa-folder mr-1"></i> 分类：优惠活动
+                        </span>
+                        <a href="./news-detail4.html" class="text-yellow-500 hover:text-yellow-400 font-semibold">
+                            查看详情 <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 公告项 5 -->
+                <div class="bg-gray-800 p-6 rounded-xl shadow-lg hover:shadow-yellow-500/20 transition-all border-l-4 border-yellow-500">
+                    <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-3">
+                        <div class="flex items-center gap-3 mb-2 md:mb-0">
+                            <span class="px-3 py-1 bg-yellow-600 text-white text-xs rounded-full font-semibold">合作</span>
+                            <h3 class="text-xl font-bold text-yellow-400">天地银行与阎王殿达成战略合作协议</h3>
+                        </div>
+                        <span class="text-gray-500 text-sm">2023-12-20</span>
+                    </div>
+                    <p class="text-gray-300 mb-4">
+                        近日，天地银行与阎王殿正式签署战略合作协议，双方将在阴间基础设施建设、
+                        往生者金融服务、轮回转世资金管理等领域展开深度合作...
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm text-gray-500">
+                            <i class="fas fa-eye mr-1"></i> 阅读：22,345 &nbsp;
+                            <i class="fas fa-folder mr-1"></i> 分类：新闻动态
+                        </span>
+                        <a href="./news-detail5.html" class="text-yellow-500 hover:text-yellow-400 font-semibold">
+                            查看详情 <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 公告项 6 -->
+                <div class="bg-gray-800 p-6 rounded-xl shadow-lg hover:shadow-yellow-500/20 transition-all border-l-4 border-red-500">
+                    <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-3">
+                        <div class="flex items-center gap-3 mb-2 md:mb-0">
+                            <span class="px-3 py-1 bg-orange-600 text-white text-xs rounded-full font-semibold">优惠</span>
+                            <h3 class="text-xl font-bold text-yellow-400">冬季冥币兑换优惠活动火热进行中</h3>
+                        </div>
+                        <span class="text-gray-500 text-sm">2023-12-15</span>
+                    </div>
+                    <p class="text-gray-300 mb-4">
+                        为回馈广大客户，天地银行推出冬季冥币兑换优惠活动。活动期间，
+                        凡兑换冥币满10000元即可享受9.5折优惠，满50000元享受9折优惠，更有机会抽取轮回VIP套餐...
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm text-gray-500">
+                            <i class="fas fa-eye mr-1"></i> 阅读：25,678 &nbsp;
+                            <i class="fas fa-folder mr-1"></i> 分类：优惠活动
+                        </span>
+                        <a href="./news-detail25.html" class="text-yellow-500 hover:text-yellow-400 font-semibold">
+                            查看详情 <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 分页 -->
+            <div class="flex justify-center mt-12">
+                <nav class="flex items-center gap-2">
+                    <button class="px-4 py-2 bg-gray-700 text-gray-300 rounded hover:bg-gray-600 transition">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="px-4 py-2 bg-yellow-500 text-black rounded font-semibold">1</button>
+                    <button class="px-4 py-2 bg-gray-700 text-gray-300 rounded hover:bg-gray-600 transition">2</button>
+                    <button class="px-4 py-2 bg-gray-700 text-gray-300 rounded hover:bg-gray-600 transition">3</button>
+                    <span class="text-gray-500 px-2">...</span>
+                    <button class="px-4 py-2 bg-gray-700 text-gray-300 rounded hover:bg-gray-600 transition">10</button>
+                    <button class="px-4 py-2 bg-gray-700 text-gray-300 rounded hover:bg-gray-600 transition">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </nav>
             </div>
         </div>
     </section>
